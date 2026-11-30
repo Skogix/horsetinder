@@ -1,0 +1,6 @@
+{
+  "name": "Neigh",
+  "description": "Horse Tinder — swipe right for equestrian matches, send whinnies, and meet your pasture soulmate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

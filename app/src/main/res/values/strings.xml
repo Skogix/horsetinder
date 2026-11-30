@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">Neigh</string>
+    <string name="app_tagline">Find your stablemate</string>
+
+    <!-- Navigation -->
+    <string name="nav_pasture">Pasture</string>
+    <string name="nav_matches">Stable</string>
+    <string name="nav_profile">My Stall</string>
+
+    <!-- Pasture / Swipe Screen -->
+    <string name="stamp_neigh">NEIGH!</string>
+    <string name="stamp_heehaw">HEE-HAW!</string>
+    <string name="stamp_whoa">WHOA!</string>
+    <string name="stamp_super_neigh">SUPER NEIGH!</string>
+    <string name="stamp_rainbow_neigh">MYTHIC NEIGH!</string>
+    <string name="action_rewind">Rewind last swipe</string>
+    <string name="action_pass">Whoa, pass</string>
+    <string name="action_carrot">Gift a crunchy carrot</string>
+    <string name="action_super_neigh">Super Neigh</string>
+    <string name="action_like">Neigh, like</string>
+    <string name="action_horse_details">View horse details</string>
+    <string name="action_filter_pasture">Filter pasture</string>
+    <string name="empty_pasture_title">Pasture all grazed!</string>
+    <string name="empty_pasture_subtitle">You\'ve met every equine within your paddock range. Reset the pasture to trot through the herd again.</string>
+    <string name="action_reset_pasture">Reset Pasture</string>
+    <string name="action_clear_filters">Clear Filters</string>
+    <string name="verified_thoroughbred">Verified Steed</string>
+    <string name="slide_prompts_header">Pasture Prompts</string>
+    <string name="slide_stats_header">Stable Stats</string>
+    <string name="filter_title">Pasture Filters</string>
+    <string name="filter_all_vibes">All Vibes</string>
+    <string name="filter_max_distance">Max Pasture Distance</string>
+    <string name="filter_apply">Apply Filters</string>
+
+    <!-- Monetization / Tiers (100% Fake Parody) -->
+    <string name="paywall_title">Upgrade Your Pasture</string>
+    <string name="paywall_subtitle">100% Fake Haybucks · $0.00 real money · Switch tiers anytime!</string>
+    <string name="tier_free_name">Burro Basic</string>
+    <string name="tier_free_price">FREE · Forever</string>
+    <string name="tier_monthly_name">Neigh+ Stable</string>
+    <string name="tier_monthly_price">9.99 Haybucks / mo</string>
+    <string name="tier_vip_name">THE BIG STUD PACKAGE</string>
+    <string name="tier_vip_price">99.99 Haybucks / mo</string>
+    <string name="paywall_current_plan">Current Tier</string>
+    <string name="paywall_activate_free">Downgrade to Donkeys</string>
+    <string name="paywall_activate_monthly">Unlock Real Horses &amp; Carrots</string>
+    <string name="paywall_activate_vip">UNLEASH BIG STUD VIP</string>
+    <string name="paywall_disclaimer">Parody monetization — no real purchase or payment will ever happen.</string>
+
+    <!-- Match Celebration -->
+    <string name="match_title">It\'s a Neigh!</string>
+    <string name="match_heehaw_title">It\'s a Hee-Haw!</string>
+    <string name="match_super_title">Super Neigh Match!</string>
+    <string name="match_unicorn_title">Rainbow Unicorn Match!</string>
+    <string name="match_carrot_title">Carrot Swoon Match!</string>
+    <string name="match_cta_chat">Send a Whinny</string>
+    <string name="match_cta_keep_grazing">Keep Grazing</string>
+
+    <!-- Stable / Matches Screen -->
+    <string name="stable_title">Your Stable</string>
+    <string name="new_matches_header">Fresh Matches</string>
+    <string name="messages_header">Whinnies</string>
+    <string name="empty_matches_title">No stablemates yet</string>
+    <string name="empty_matches_subtitle">Head back to the Pasture and swipe right on an equine that catches your eye!</string>
+    <string name="action_go_to_pasture">Explore Pasture</string>
+    <string name="say_neigh_prompt">Tap to send your first whinny!</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_input_placeholder">Send a whinny…</string>
+    <string name="chat_send_description">Send message</string>
+    <string name="chat_carrot_description">Send a carrot gift</string>
+    <string name="chat_back_description">Back to matches</string>
+    <string name="chat_more_description">More options</string>
+    <string name="chat_unmatch">Unmatch</string>
+    <string name="chat_view_profile">View Profile</string>
+    <string name="chat_icebreakers_label">Quick Whinnies</string>
+    <string name="chat_typing_suffix">is stamping a hoof…</string>
+
+    <!-- Profile / My Stall Screen -->
+    <string name="profile_title">My Stall</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_save">Save Stall</string>
+    <string name="profile_cancel">Cancel</string>
+    <string name="profile_change_photo">Change Photo</string>
+    <string name="profile_stats_title">Pasture Telemetry</string>
+    <string name="profile_stat_swipes">Swipes</string>
+    <string name="profile_stat_matches">Matches</string>
+    <string name="profile_stat_rate">Match Rate</string>
+    <string name="profile_stat_supers">Super Neighs</string>
+    <string name="profile_stat_carrots">Carrots Gifted</string>
+    <string name="profile_reset_all">Reset Swipes &amp; Matches</string>
+    <string name="profile_reset_dialog_title">Start a Fresh Grazing Season?</string>
+    <string name="profile_reset_dialog_body">This will clear all swipes, matches, and whinny chats so you can meet the entire herd all over again.</string>
+    <string name="profile_confirm_reset">Reset Herd</string>
+</resources>
